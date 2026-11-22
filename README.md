@@ -26,6 +26,8 @@ Systems, graphics, and gameplay programmer building custom C++ engines, cross-pl
 
 ### 2. BitBlast — 2D Multiplayer Tank Game
 
+**Playable Web Build:** [Play in Browser](https://www.jordanyeoxy.com/games/bitblast/play/) | **Source:** Private Academic Repo (GAM150)
+
 **Role:** Network, Particle & Gameplay Systems Programmer | **Stack:** `C++` · `Winsock (TCP)` · `Alpha Engine`
 
 * **The Problem:** Build a real-time 2D pixel-art multiplayer tank shooter from scratch in C++ without a commercial game engine's built-in networking or VFX tools.
@@ -61,7 +63,7 @@ Systems, graphics, and gameplay programmer building custom C++ engines, cross-pl
 | Project | Domain | Repository Status | Core Tech | 
 | :--- | :--- | :--- | :--- | 
 | **Runi** | Gamified Android Running App | Private Academic Repo | `C++20`, `OpenGL ES 3.0`, `Android JNI`, `SDL3` | 
-| **BitBlast** | 2D Multiplayer Tank Game | Private Academic Repo | `C++`, `Winsock (TCP)`, `Alpha Engine` | 
+| **BitBlast** | 2D Multiplayer Tank Game | [Play Live Demo](https://www.jordanyeoxy.com/games/bitblast/play/) | `C++`, `Winsock (TCP)`, `Alpha Engine` |
 | **Duck Duck Goods** | Duck Shopping Survival Game (48-Hour Jam) | [Play in Browser (itch.io)](https://jaslynnn.itch.io/duck-duck-goods) | `C#`, `Unity` |
 
 ## Core Technical Stack
