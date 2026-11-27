@@ -62,9 +62,9 @@ Systems, graphics, and gameplay programmer building custom C++ engines, cross-pl
 
 ## Project Summary
 
-| Project | Domain | Repository Status | Core Tech | 
+| Project | Domain | Showcase | Core Tech | 
 | :--- | :--- | :--- | :--- | 
-| **Runi** | Gamified Android Running App | Private Academic Repo | `C++20`, `OpenGL ES 3.0`, `Android JNI`, `SDL3` | 
+| **Runi** | Gamified Android Running App | [Demo & Details](https://www.jordanyeoxy.com/games/runi/) | `C++20`, `OpenGL ES 3.0`, `Android JNI`, `SDL3` |
 | **BitBlast** | 2D Multiplayer Tank Game | [Play Live Demo](https://www.jordanyeoxy.com/games/bitblast/play/) | `C++`, `Winsock (TCP)`, `Alpha Engine` |
 | **Duck Duck Goods** | Duck Shopping Survival Game (48-Hour Jam) | [Play in Browser (itch.io)](https://jaslynnn.itch.io/duck-duck-goods) | `C#`, `Unity` |
 
