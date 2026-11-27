@@ -10,6 +10,8 @@ Systems, graphics, and gameplay programmer building custom C++ engines, cross-pl
 
 ### 1. Runi - Android C++ & OpenGL ES Rendering Engine
 
+**Project Showcase & Demo Video:** [View on Portfolio](https://www.jordanyeoxy.com/games/runi/) | **Source:** Private Academic Repo (Studio 200)
+
 **Role:** Graphics & Systems Programmer | **Stack:** `C++20` · `OpenGL ES 3.0` · `OpenGL 4.3` · `Android JNI / Kotlin` · `SDL3` · `Mapbox` · `FreeType`
 
 * **The Problem:** High-level mobile UI wrappers introduce visible latency and marker jitter when rendering live GPS telemetry, multi-ghost race replays, and particle effects over interactive vector maps.
